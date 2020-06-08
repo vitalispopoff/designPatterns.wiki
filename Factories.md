@@ -35,7 +35,14 @@ The implementation_03 moves the toy subclasses into their respective enum entiti
 
 According to the [binpress](https://www.binpress.com/factory-design-pattern/) the Factory Method differs from the Simple Factory in introducing a dedicated interface, that takes the responsibility of connecting between the business logic, and the classes doing the factory stuff. Wait what ?
 
-Keep calm, and check the implementation_03.
+Keep calm, and check the [implementation_03.ToyFactory](https://github.com/vitalispopoff/designPatterns/blob/master/src/factories/simpleFactory/implementation_03/ToyFactory.java) : in the declaration of the `produceToy` we're directly calling out the enum.
+
+The business logic is connected to the factory class, and has now idea about the interface, which - let's be clear - is there only to force the enum to implement the methods. It least that's what I reckon at this point.
+
+Switching the declaration to the interface changes the situation drammatically:
+the business logic doesn't know about the factory classes anymore, the responsibility of connecting those two are now the interface's thing.
+
+This is actually the implementation_04, and we're probably indeed in the factory method domain now.
 
 
 
