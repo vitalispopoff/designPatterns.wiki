@@ -50,10 +50,10 @@ Supposedly nothing changes, yet the `Factory` interface forces the enum to be fo
 
 The implementation_03 moves the toy subclasses into their respective enum entities bodies. We're left with 
 
- * `Toy` - supclass for toys
- * `ToyFactory` - a client
- * `ToyType` - a combine-harvester-like monster
- * `SimpleFactory` - a factory-atrocities interface
+ * `Toy` - superclass defining toys
+ * `ToyProducer` - a client class that calls for the `Toy` objects
+ * `ToyType` - a combine-harvester-like monster responsible for the recognizing the context, and providing proper objects
+ * `Factory` - a factory-atrocities interface, which actually doesn't do a thing yet...
 
 ## Factory Method
 
