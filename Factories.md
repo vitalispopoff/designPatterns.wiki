@@ -43,6 +43,7 @@ Switching the declaration to the interface changes the situation drammatically:
 the business logic doesn't know about the factory classes anymore, the responsibility of connecting those two are now the interface's thing.
 
 This is actually the implementation_04, and we're probably indeed in the factory method domain now.
+Also - the Toy subclasses are now extracted from the enum, and put in the Toys package. This part of the implementation_03 was to check out how far we could move with the enum madness...
 
 
 
