@@ -7,7 +7,7 @@ This scheme is said to be so basic, that actually not even a design pattern, but
 
 ### [Initial case](https://github.com/vitalispopoff/designPatterns/tree/master/src/factories/_initialCase) 
 
-is based on the [short analysis of the factory patterns by binpress.com](https://www.binpress.com/factory-design-pattern/) : it's a toy factory delivering two subclasses of `toy` objects.
+is based on the short analysis of the factory patterns: it's a toy factory delivering two subclasses of `toy` objects.
 
 The aggregation of a context data, the context-based decision on the class of a to-be-delivered object, and the return, are all in the same method declared in the business logic class `ToyFactory` : `public Toy produceToy(String toyName)`.
 
@@ -51,3 +51,9 @@ Also - the Toy subclasses are now extracted from the enum, and put in the Toys p
 
 
 ## Abstract Factory 
+
+
+---
+## Sources:
+1. [Gary Woodfine, Simple Factory Pattern.](https://garywoodfine.com/simple-factory-pattern/)
+2. [Binpress, Factory Design Pattern](https://www.binpress.com/factory-design-pattern/)
