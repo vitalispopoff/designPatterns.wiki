@@ -5,7 +5,7 @@ Am i right?
 
 This scheme is said to be so basic, that actually not even a design pattern, but rather a technique.
 
-### [Initial case](https://github.com/vitalispopoff/designPatterns/tree/master/src/factories/simpleFactory/_initialCase) 
+### [Initial case](https://github.com/vitalispopoff/designPatterns/tree/master/src/factories/_initialCase) 
 
 is based on the [short analysis of the factory patterns by binpress.com](https://www.binpress.com/factory-design-pattern/) : it's a toy factory delivering two subclasses of `toy` objects.
 
@@ -19,12 +19,12 @@ The most straightforward idea that probably represents the `Simple Factory` is m
 
 On one hand this literally takes the responsibility of the method off the `ToyFactory`, on the other hand, there is still a class that requires intervention whenever the list of toys changes.
 
-The implementation 02 changes this introducing a dedicated `ToyType` enum, which translates the context into a proper subclass, and returns its object.
+The implementation_02 changes this introducing a dedicated `ToyType` enum, which translates the context into a proper subclass, and returns its object.
 This however requires a declaration of an interface, which delivers the `constructToy` method to be implemented across the enum.
 
 From now on all we need is editing an enum, and adding the toy subclasses.
 
-The implementation 03 moves the toy subclasses into their respective enum entities bodies. We're left with 
+The implementation_03 moves the toy subclasses into their respective enum entities bodies. We're left with 
 
  * `Toy` - supclass for toys
  * `ToyFactory` - a client
@@ -32,6 +32,13 @@ The implementation 03 moves the toy subclasses into their respective enum entiti
  * `SimpleFactory` - a factory-atrocities interface
 
 ## Factory Method
+
+According to the [binpress](https://www.binpress.com/factory-design-pattern/) the Factory Method differs from the Simple Factory in introducing a dedicated interface, that takes the responsibility of connecting between the business logic, and the classes doing the factory stuff. Wait what ?
+
+Keep calm, and check the implementation_03.
+
+
+
 
 
 
