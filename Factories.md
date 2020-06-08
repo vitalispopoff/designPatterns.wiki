@@ -23,7 +23,9 @@ That's basically it.
 
 ### Implementations
 
-The most straightforward idea that probably represents the `Simple Factory` is moving the `produceToy` method's body to another method in another class: `SimpleFactory` > `public Toy constructToy(String toyName)`.
+The most straightforward idea that probably represents the `Simple Factory` would be to move the `produceToy` method's body into another method, which would have to be declared in a brand newclass, called like `Factory` or whatever...
+
+![Implementation_01 scheme](https://github.com/vitalispopoff/designPatterns/blob/master/src/factories/simpleFactory/implementation_01/uml/Factory_01.png)
 
 On one hand this literally takes the responsibility of the method off the `ToyFactory`, on the other hand, there is still a class that requires intervention whenever the list of toys changes.
 
