@@ -37,15 +37,16 @@ On the other hand, this ain't the real solution: as there is still a class requi
 
 This implementation is a bit weird.
 
-Class `ToyType` should be probably an abstract class responsible for delivery of a context logic at a local-level. 
+Class `ToyType` should be probably a class responsible for a delivery of a context logic. 
 
-However it seems that this function may be perfectly implemented with an enum, which (bonus!) implements an interface responsible for the proper construction method declaration.
-So the `ToyType` is `enum`
+However it seems that this function may be neatly implemented with an enum, which (bonus!) has to implement an interface responsible for the proper construction method declaration in order to guarantee uniformity of the key method implementation across its entities.
 
-changes this introducing a dedicated `ToyType` enum, which translates the context into a proper subclass, and returns its object.
-This however requires a declaration of an interface, which delivers the `constructToy` method to be implemented across the enum.
+BTW - we could declare `constructToy(...)` as an abstract method inside the enum rather, than doin' it in a separate interface, but eventually we'll need the interface anyway I guess.
 
-From now on all we need is editing an enum, and adding the toy subclasses.
+So the `ToyType` is `enum` providing a separate constant for each `Toy` subclass. Each `ToyType` entity contains a local `@Override` of a `Factory` interface declared `constructToy` method.
+The `ToyProducer` class knows about the `ToyType`, and uses its entities as a context data.
+
+Supposedly nothing changes, yet the `Factory` interface forces the enum to be formatted in a specific way, also it is not a regular class we're about to maintain anymore - it's an enum.
 
 The implementation_03 moves the toy subclasses into their respective enum entities bodies. We're left with 
 
