@@ -15,9 +15,11 @@ is a `ToyProducer` class delivering two subclasses of `Toy` objects.
 
 ![Initial case structure scheme](https://github.com/vitalispopoff/designPatterns/blob/master/src/factories/_initialCase/uml/Factories_initialCase.png)
 
-The aggregation of a context data, the context-based decision on the class of a to-be-delivered object, and the return, are all in the same method declared in the business logic class `ToyFactory` : `public Toy produceToy(String toyName)`.
+The aggregation of a context data, the context-based decision on the class of a to-be-delivered object, and the return of the result objects, are all hard-coded in one method declared in the business logic class `ToyProducer` : `public Toy produceToy(String toyName)`, as a simple `if` `else if` `else` set of statements.
 
-With every new toy subclass added, the method needs a modification, and that's basically it.
+The problem with the code arises with every new toy subclass added: the method `produceToy(...)` needs a modification.
+
+That's basically it.
 
 ### Implementations
 
