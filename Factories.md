@@ -13,6 +13,8 @@ This scheme is said to be so basic, that actually not even a design pattern, but
 
 is a `ToyProducer` class delivering two subclasses of `Toy` objects.
 
+![Initial case structure scheme](https://github.com/vitalispopoff/designPatterns/blob/master/src/factories/_initialCase/uml/Factories_initialCase.png)
+
 The aggregation of a context data, the context-based decision on the class of a to-be-delivered object, and the return, are all in the same method declared in the business logic class `ToyFactory` : `public Toy produceToy(String toyName)`.
 
 With every new toy subclass added, the method needs a modification, and that's basically it.
