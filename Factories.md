@@ -37,6 +37,11 @@ On the other hand, this ain't the real solution: as there is still a class requi
 
 This implementation is a bit weird.
 
+Class `ToyType` should be probably an abstract class responsible for delivery of a context logic at a local-level. 
+
+However it seems that this function may be perfectly implemented with an enum, which (bonus!) implements an interface responsible for the proper construction method declaration.
+So the `ToyType` is `enum`
+
 changes this introducing a dedicated `ToyType` enum, which translates the context into a proper subclass, and returns its object.
 This however requires a declaration of an interface, which delivers the `constructToy` method to be implemented across the enum.
 
