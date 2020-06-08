@@ -27,7 +27,9 @@ The most straightforward idea that probably represents the `Simple Factory` woul
 
 ![Implementation_01 scheme](https://github.com/vitalispopoff/designPatterns/blob/master/src/factories/simpleFactory/implementation_01/uml/Factory_01.png)
 
-On one hand this literally takes the responsibility of the method off the `ToyFactory`, on the other hand, there is still a class that requires intervention whenever the list of toys changes.
+On one hand this step results in literal taking the responsibility of a context recognition and object construction off the `ToyProducer`, hence keeping it safe from unnecessary refactorisations caused by strictly operational issues.
+
+On the other hand, this ain't the real solution: as there is still a class requiring a daily-basis interventions whenever the list of toys changes, and this new class will eventually get messy.
 
 The implementation_02 changes this introducing a dedicated `ToyType` enum, which translates the context into a proper subclass, and returns its object.
 This however requires a declaration of an interface, which delivers the `constructToy` method to be implemented across the enum.
