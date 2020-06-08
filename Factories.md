@@ -48,11 +48,22 @@ The `ToyProducer` class knows about the `ToyType`, and uses its entities as a co
 
 Supposedly nothing changes, yet the `Factory` interface forces the enum to be formatted in a specific way, also it is not a regular class we're about to maintain anymore - it's an enum.
 
-The implementation_03 moves the toy subclasses into their respective enum entities bodies. We're left with 
+### Implementation_03
 
- * `Toy` - superclass defining toys
- * `ToyProducer` - a client class that calls for the `Toy` objects
- * `ToyType` - a combine-harvester-like monster responsible for the recognizing the context, and providing proper objects
+![Implementation_03 scheme](https://github.com/vitalispopoff/designPatterns/blob/master/src/factories/simpleFactory/implementation_03/uml/Factory_03.png)
+
+Watch out! This is a sidequest - testing how far we can go with an enum exploitation.
+
+Each toy list update requires not only the enum updated, but also adding a new Toy-family class.
+There's no much we can do, but still there's something to mess around with, as the Toy-ihneriting classes may be moved into the `ToyType` entities, to become nested classes.
+
+The scheme doesn't change much except for the `ToyDoll` and `ToyBall` becoming `private`, but, the `ToyType` entities `BALL` and `DOLL` grow in terms of their body code. Also they both are now self-sufficient carrying classes wich objects they construct, and deliver. 
+
+So we're left with 
+
+ * `Toy` - superclass defining toys;
+ * `ToyProducer` - a client class that calls for the `Toy` objects;
+ * `ToyType` - a combine-harvester-like monster responsible for the recognizing the context, and providing proper objects of the carried around `Toy` subclasses;
  * `Factory` - a factory-atrocities interface, which actually doesn't do a thing yet...
 
 ## Factory Method
