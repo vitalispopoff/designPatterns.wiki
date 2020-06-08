@@ -1,3 +1,7 @@
+DISCLAIMER: This article is a set of unverified notes.
+
+--
+
 We might engroup, I guess, those (almost) three patterns into one, as their objective is to replace and reorganize the recognition of a contenxt, a context-based decisions, and return of a decision results from the business logic.
 Am i right?
 
