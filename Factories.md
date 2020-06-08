@@ -82,7 +82,8 @@ the business logic doesn't know about the factory classes anymore, the responsib
 This is actually the implementation_04, and we're probably indeed in the factory method domain now.
 Also - the Toy subclasses are now extracted back from the enum, and put in the Toys package. This part of the implementation_03 was to check out how far we could move with the enum madness...
 
-_Ad rem_: this description of the factory method seems to be consistent with the GoF:DesignPatterns[...] definition with this single exception, that the _concrete creator classes_ are embedded in a single enum class.
+_Ad rem_: this description of the factory method seems to be consistent with the GoF:DesignPatterns[...] definition with this single exception, that the _concrete creator classes_ are embedded in a single enum class as its entities.
+What can I say except for that I feel the urge to explore this solution...
 
 
 
