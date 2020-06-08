@@ -5,11 +5,11 @@
 We might engroup, I guess, those (almost) three patterns into one, as their objective is to replace and reorganize the recognition of a contenxt, a context-based decisions, and return of a decision results from the business logic.
 Am i right?
 
-## Simple Factory
+# Simple Factory
 
 This scheme is said to be so basic, that actually not even a design pattern, but rather a technique.
 
-### [Initial case](https://github.com/vitalispopoff/designPatterns/tree/master/src/factories/_initialCase) 
+## [Initial case](https://github.com/vitalispopoff/designPatterns/tree/master/src/factories/_initialCase) 
 
 is a `ToyProducer` class delivering two subclasses of `Toy` objects.
 
@@ -21,7 +21,7 @@ The problem with the code arises with every new toy subclass added: the method `
 
 That's basically it.
 
-### Implementations
+## Implementations
 
 The most straightforward idea that probably represents the `Simple Factory` would be to move the `produceToy` method's body into another method, which would have to be declared in a brand newclass, called like `Factory` or whatever...
 
@@ -31,7 +31,13 @@ On one hand this step results in literal taking the responsibility of a context 
 
 On the other hand, this ain't the real solution: as there is still a class requiring a daily-basis interventions whenever the list of toys changes, and this new class will eventually get messy.
 
-The implementation_02 changes this introducing a dedicated `ToyType` enum, which translates the context into a proper subclass, and returns its object.
+### Implementation_02
+
+![Implementation_02 scheme](https://github.com/vitalispopoff/designPatterns/blob/master/src/factories/simpleFactory/implementation_02/uml/Factory_02.png)
+
+This implementation is a bit weird.
+
+changes this introducing a dedicated `ToyType` enum, which translates the context into a proper subclass, and returns its object.
 This however requires a declaration of an interface, which delivers the `constructToy` method to be implemented across the enum.
 
 From now on all we need is editing an enum, and adding the toy subclasses.
