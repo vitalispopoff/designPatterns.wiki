@@ -19,7 +19,9 @@ The aggregation of a context data, the context-based decision on the class of a 
 
 The problem with the code arises with every new toy subclass added: the method `produceToy(...)` needs a modification.
 
-That's basically it.
+That's basically it, or is it?
+
+It seems like we need the factory class to be abstract or even an interface. This calls for a deeper dig.
 
 ## Implementations
 
