@@ -85,17 +85,24 @@ Also - the Toy subclasses are now extracted back from the enum, and put in the T
 _Ad rem_: this description of the factory method seems to be consistent with the GoF:DesignPatterns[...] definition with this single exception, that the _concrete creator classes_ are embedded in a single enum class as its entities.
 What can I say except for that I feel the urge to explore this solution...
 
-
-
-
-
-
-
 ## Abstract Factory 
+
+This one needs additional complication of the scheme, that's why we extract one of the parameters and promote to the independent context variable, so instead of a factory chosing between two (or more) products, we'll end up with two (or more) factories which provide two (or more) products each.
+
+We'll provide each toy type for each gender:
+* balls :
+ * beach balls for girls
+ * soccer balls for boys
+* dolls :
+ * burbie dolls for girls
+ * g-eye-jaw action figures for boys
 
 
 ---
 ## Sources:
-1. [Gary Woodfine, Simple Factory Pattern.](https://garywoodfine.com/simple-factory-pattern/)
-2. [Binpress, Factory Design Pattern](https://www.binpress.com/factory-design-pattern/)
-3. [simpleDeveloper, How To Use Simple Factory Design Pattern In Java](http://simpledeveloper.com/simple-factory-design-pattern-in-java/)
+
+1. [Wiki, Factory Method](https://en.wikipedia.org/wiki/Factory_method_pattern)
+2. [Wiki, Abstract Factory](https://en.wikipedia.org/wiki/Abstract_factory_pattern)
+3. [Gary Woodfine, Simple Factory Pattern.](https://garywoodfine.com/simple-factory-pattern/)
+4. [Binpress, Factory Design Pattern](https://www.binpress.com/factory-design-pattern/)
+5. [simpleDeveloper, How To Use Simple Factory Design Pattern In Java](http://simpledeveloper.com/simple-factory-design-pattern-in-java/)
