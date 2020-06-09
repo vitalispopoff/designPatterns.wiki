@@ -5,10 +5,6 @@
 We might engroup, I guess, those (almost) three patterns into one, as their objective is to replace and reorganize the recognition of a contenxt, a context-based decisions, and return of a decision results from the business logic.
 Am i right?
 
-# Simple Factory
-
-This scheme is said to be so basic, that actually not even a design pattern, but rather a technique.
-
 ## [Initial case](https://github.com/vitalispopoff/designPatterns/tree/master/src/factories/_initialCase) 
 
 is a `ToyProducer` class delivering two subclasses of `Toy` objects.
@@ -19,9 +15,11 @@ The aggregation of a context data, the context-based decision on the class of a 
 
 The problem with the code arises with every new toy subclass added: the method `produceToy(...)` needs a modification.
 
-That's basically it, or is it?
+# Simple Factory
 
-It seems like we need the factory class to be abstract or even an interface. This calls for a deeper dig.
+This scheme is said to be so basic, that actually not even a design pattern, but rather a technique, and the main idea behind it is to take the processes of context-based decision and construction of the objects, and separate from an actual business logic.
+
+Also It seems like the factory class needs to be abstract or even an interface. This calls for a deeper dig - probably in later commits.
 
 ## Implementations
 
