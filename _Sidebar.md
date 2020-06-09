@@ -1,2 +1,2 @@
 * [Singleton](https://github.com/vitalispopoff/designPatterns/wiki/Singleton)
-* [Factories]()
+* [Factories](https://github.com/vitalispopoff/designPatterns/wiki/Factories)
