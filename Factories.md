@@ -98,3 +98,4 @@ What can I say except for that I feel the urge to explore this solution...
 ## Sources:
 1. [Gary Woodfine, Simple Factory Pattern.](https://garywoodfine.com/simple-factory-pattern/)
 2. [Binpress, Factory Design Pattern](https://www.binpress.com/factory-design-pattern/)
+3. [simpleDeveloper, How To Use Simple Factory Design Pattern In Java](http://simpledeveloper.com/simple-factory-design-pattern-in-java/)
