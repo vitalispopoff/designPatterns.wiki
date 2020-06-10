@@ -95,6 +95,7 @@ We'll provide toys profiled by their target gender.
 
 Now for the short explanation:
 according to my elusive knowledge certain elements and relations depicted in the scheme are not a part of a canonical version of the abstract factory design pattern: these were presented in black (relation arrows) and white (classes).
+The ToyProducer class is greyed as it is considered a client class.
 
 
 
