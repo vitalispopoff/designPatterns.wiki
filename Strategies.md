@@ -12,3 +12,11 @@ and hopefully switch between different fuel modes on the fly.
 
 So we wan't as many different algorithms as possible, and all available on demand.
 
+
+### Bibliography
+
+* [Null Object, Wiki](https://en.wikipedia.org/wiki/Null_object_pattern)
+* [Null Object, Baeldung](https://www.baeldung.com/java-null-object-pattern)
+* [Strategy, Wiki](https://en.wikipedia.org/wiki/Strategy_pattern)
+* [Strategy, Bealdung](https://www.baeldung.com/java-strategy-pattern)
+
