@@ -93,6 +93,11 @@ We'll provide toys profiled by their target gender.
 
 ![Abstract factory - implementation_05 scheme](https://github.com/vitalispopoff/designPatterns/blob/master/src/factories/abstractFactory/implementation_05/uml/AbstractFactory_implementation_05.png)
 
+Now for the short explanation:
+according to my elusive knowledge certain elements and relations depicted in the scheme are not a part of a canonical version of the abstract factory design pattern: these were presented in black (relation arrows) and white (classes).
+
+
+
 ---
 ## Sources:
 
