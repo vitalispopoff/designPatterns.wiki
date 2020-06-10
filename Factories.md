@@ -89,14 +89,9 @@ What can I say except for that I feel the urge to explore this solution...
 
 This one needs additional complication of the scheme, that's why we extract one of the parameters and promote to the independent context variable, so instead of a factory chosing between two (or more) products, we'll end up with two (or more) factories which provide two (or more) products each.
 
-We'll provide toys by their target gender:
-* for girls :
- * beach balls,
- * burbie dolls.
-* for boys :
- * soccer balls,
- * g-eye-jaw action figures.
+We'll provide toys profiled by their target gender.
 
+![Abstract factory - implementation_05 scheme](https://github.com/vitalispopoff/designPatterns/blob/master/src/factories/abstractFactory/implementation_05/uml/AbstractFactory_implementation_05.png)
 
 ---
 ## Sources:
