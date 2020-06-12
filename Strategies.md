@@ -28,6 +28,7 @@ TL;DR: as many different algorithms as possible, and all available straight away
 
 * [Null Object, Wiki](https://en.wikipedia.org/wiki/Null_object_pattern)
 * [Null Object, Baeldung](https://www.baeldung.com/java-null-object-pattern)
+* [Null Object, Oberlin.edu](http://www.cs.oberlin.edu/~jwalker/nullObjPattern/)
 * [Strategy, Wiki](https://en.wikipedia.org/wiki/Strategy_pattern)
 * [Strategy, Bealdung](https://www.baeldung.com/java-strategy-pattern)
 
