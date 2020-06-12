@@ -19,6 +19,14 @@ TL;DR: as many different algorithms as possible, and all available straight away
 ## Null Object
 
 
+
+On the other hand according to the [_jwalker_](http://www.cs.oberlin.edu/~jwalker/nullObjPattern/) the null object is regarded as a special case for two related design patterns:
+* Whole Value
+* Exceptional Value
+
+both described in [The Checks (:) Pattern Langauge of Information Integrity](http://c2.com/ppr/checks.html) - this needs further reading.
+
+
 ## State
 
 
