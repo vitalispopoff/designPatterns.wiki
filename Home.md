@@ -8,16 +8,19 @@ The entry point is the _Design Patterns_ by the GoF. From there we'll try to cat
 * active object [3]
 * adapter [1],[3]
 
+
 * balking [3]
 * binding properties [3]
 * blackboard [3]
 * bridge [1],[3]
 * builder [1],[3]
 
+
 * chain of responsibility [1], [3]
 * command [3]
 * composite [1],[3]
 * compute kernel [3]
+
 
 * decorator [1], [3]
 * deferred validation [10]
@@ -25,10 +28,12 @@ The entry point is the _Design Patterns_ by the GoF. From there we'll try to cat
 * diagnostic query [10]
 * double-cheked locking [3]
 
+
 * echo back [10]
 * event-based asynchronous [3]
 * exceptional value [10]
 * extension object [4]
+
 
 * Facade [1],[3]
 * factory method [1],[3]
@@ -36,18 +41,24 @@ The entry point is the _Design Patterns_ by the GoF. From there we'll try to cat
 * forecast confirmation [10]
 * front controller [3]
 
+
 * guarded suspension [3]
 
+
 * hypothetical publication [10]
+
 
 * instant projection [10]
 * interpreter [1],[3]
 * iterator [1], [3]
 
+
 * join [3]
+
 
 * lazy initialization [3]
 * lock [3]
+
 
 * marker [3]
 * meaningless behaviour [10]
@@ -59,17 +70,22 @@ The entry point is the _Design Patterns_ by the GoF. From there we'll try to cat
 * monitor object [3]
 * multiton [3]
 
+
 * null object [2],[3]
+
 
 * object pool [3]
 * observer [1],[3]
 
+
 * prototype [1], [3]
 * proxy [3]
+
 
 * reactor [3]
 * read-write lock [3]
 * resource acquisition is initialization (RAII) [3]
+
 
 * scheduler [3]
 * servant [3]
@@ -78,15 +94,19 @@ The entry point is the _Design Patterns_ by the GoF. From there we'll try to cat
 * state [1],[3]
 * strategy [1],[3]
 
+
 * template method [1],[3]
 * thread pool [3]
 * thread-specific storage [3]
 * twin [3]
 
+
 * whole value [10]
+
 
 * visible implication [10]
 * visitor [1],[3]
+
 
 ## General bibliography
 
