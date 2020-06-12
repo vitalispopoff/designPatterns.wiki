@@ -35,8 +35,8 @@ both described in [The Checks (:) Pattern Langauge of Information Integrity](htt
 ### Bibliography
 
 * [null_1] [Null Object, Wiki](https://en.wikipedia.org/wiki/Null_object_pattern)
-* [null_2] [Null Object, Baeldung](https://www.baeldung.com/java-null-object-pattern)
-* [null_3] [Null Object, Oberlin.edu](http://www.cs.oberlin.edu/~jwalker/nullObjPattern/)
+* [null_2] [Null Object, KWoyke > Baeldung](https://www.baeldung.com/java-null-object-pattern)
+* [null_3] [Null Object, JWalker > Oberlin.edu](http://www.cs.oberlin.edu/~jwalker/nullObjPattern/)
 * [null_4] [Null Object Pattern, Bobby Woolf](http://www.cs.ox.ac.uk/people/jeremy.gibbons/dpa/nullobject.pdf)
 * [Strategy, Wiki](https://en.wikipedia.org/wiki/Strategy_pattern)
 * [Strategy, Bealdung](https://www.baeldung.com/java-strategy-pattern)
