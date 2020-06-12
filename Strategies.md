@@ -15,6 +15,15 @@ with a bit of unconventional engineering ideas You may even enable switching bet
 
 TL;DR: as many different algorithms as possible, and all available straight away on demand.
 
+
+## Null Object
+
+
+## State
+
+
+## Strategy
+
 ### Bibliography
 
 * [Null Object, Wiki](https://en.wikipedia.org/wiki/Null_object_pattern)
