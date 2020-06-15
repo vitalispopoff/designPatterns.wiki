@@ -18,7 +18,7 @@ TL;DR: as many different algorithms as possible, and all available straight away
 
 ## Null Object
 
-
+The main motivation of this pattern is to somehow counteract the aftermath of introducing a null to the business logic.
 
 On the other hand according to the [_jwalker_](http://www.cs.oberlin.edu/~jwalker/nullObjPattern/) the null object is regarded as a special case for two related design patterns:
 * Whole Value
