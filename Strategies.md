@@ -5,7 +5,7 @@ We don't have it yet, but we get the general idea of the situation : there is a 
 
 For the initial case let us have a data structure class.
 
-[Bidirectionaly linked list](https://github.com/vitalispopoff/designPatterns/blob/master/src/strategies/_initialCase/uml/_initialCase.png)
+![Bidirectionaly linked list](https://github.com/vitalispopoff/designPatterns/blob/master/src/strategies/_initialCase/uml/_initialCase.png)
 
 Starting with a bidirectionaly linked list, that soon will turn out to be not enough.
 
