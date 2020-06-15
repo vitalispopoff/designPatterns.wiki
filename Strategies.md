@@ -3,22 +3,24 @@
 
 We don't have it yet, but we get the general idea of the situation : there is a function needing an implementation, but we'd rather have like more implementation of it, and keep the ability to switch between'em.
 
-Like a proper polish style of a hybrid automobile: You buy a japanese hybrid car with a double diesel/electric engine, and then customize it to work with autogas, and add a generator to enable a use of a regular petrol.
+For the initial case let us have a data structure class.
 
-You end up with 4 different sources of energy for your car:
+[Bidirectionaly linked list](https://github.com/vitalispopoff/designPatterns/blob/master/src/strategies/_initialCase/uml/_initialCase.png)
 
-* burnt fish'n'chips oil from a local fastfood restaurant (diesel engine should cope with that, whether the fishbones, and burnt breadcrumbs are filtered out),
-* diesel,
-* regular gas (via generator to charge the batteries for the electric engine),
-* autogas,
-with a bit of unconventional engineering ideas You may even enable switching between different fuel modes on the fly.
+Starting with a bidirectionaly linked list, that soon will turn out to be not enough.
 
-TL;DR: as many different algorithms as possible, and all available straight away on demand.
-
+_TL;DR: many different algorithms, each available straight away on demand._
 
 ## Null Object
 
-The main motivation of this pattern is to somehow counteract the aftermath of introducing a null to the business logic.
+The main motivation of this pattern is to somehow counteract the aftermath of introducing a `null` to the business logic.
+In many cases `null` becomes a must-have, but not without a cost: `null` does bow to no one. No interface will work with `null`, any interaction will end up in NullPointerException, which calls for either additional logic in the algorithms, or faking the null.
+
+And that's essentially what the Null Object pattern is: faking the null.
+
+![Null Object implementation for the Node](https://github.com/vitalispopoff/designPatterns/blob/master/src/strategies/nullObject/implementation_01/uml/nullObject_implementation_01.png)
+
+
 
 On the other hand according to the [_jwalker_](http://www.cs.oberlin.edu/~jwalker/nullObjPattern/) the null object is regarded as a special case for two related design patterns:
 * Whole Value
