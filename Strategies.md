@@ -20,6 +20,19 @@ And that's essentially what the Null Object pattern is: faking the null.
 
 ![Null Object implementation for the Node](https://github.com/vitalispopoff/designPatterns/blob/master/src/strategies/nullObject/implementation_01/uml/nullObject_implementation_01.png)
 
+There are a number of advantages of the pattern:
+
+* the null part of the implementation is separated, and its definition as "doin' nothing" depends on the designers intentions,
+* the pattern structure may consist of several equivalent null object classes used interchangeably depending on the context,
+* the null object implementation may need neither separate logic nor testing procedures,
+* the separation of the null object classes makes the code easier to read and maintain,
+
+>Null Object is a concrete collaborator class that acts as thecollaborator for a client which needs one. The null >behavior is not designed to be mixed into anobject that needs some do nothing behavior. It is designed for a class >which delegates to acollaborator all of the behavior that may or may not be do nothing behavior.
+ 
+[3]>p.5
+
+_This is somewhat troubling, as the Node example may indeed be not a proper one..._
+_Need further investigation._
 
 
 On the other hand according to the [_jwalker_](http://www.cs.oberlin.edu/~jwalker/nullObjPattern/) the null object is regarded as a special case for two related design patterns:
