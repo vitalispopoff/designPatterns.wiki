@@ -20,6 +20,7 @@ The entry point is the _Design Patterns_ by the GoF. From there we'll try to cat
 + composite [1],[3]
   compute kernel [3]
 
+  day every month [5]
   decorator [1], [3]
   deferred validation [10]
   dependency injection [3]
@@ -68,11 +69,16 @@ The entry point is the _Design Patterns_ by the GoF. From there we'll try to cat
 + prototype [1], [3]
   proxy [3]
 
+  range every year [5]
   reactor [3]
   read-write lock [3]
   resource acquisition is initialization (RAII) [3]
 
+  schedule [5]
+  schedule element [5]
+  schedule's interface [5]
   scheduler [3]
+  set expression [5]
   servant [3]
 + singleton [1],[3]
   specification [3]
@@ -99,7 +105,7 @@ This section is thought to enlist all the sources found, considered worth furthe
 2. [The Null Object Pattern](https://web.archive.org/web/20170810234401/http://www.cs.ox.ac.uk/people/jeremy.gibbons/dpa/nullobject.pdf)
 3. [Software Design Pattern](https://en.wikipedia.org/wiki/Software_design_pattern)
 4. Agile Software Development, Principles, Patterns, and Practices
-5.
+5. [MFowler, Recurring Events](https://web.archive.org/web/20191105000411/http://c2.com/ppr/schedule.pdf)
 6.
 7.
 8.
