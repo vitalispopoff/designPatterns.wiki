@@ -109,7 +109,7 @@ This section is thought to enlist all the sources found, considered worth furthe
 6.
 7.
 8.
-9.
+9. [Portland Pattern Repository](http://c2.com/ppr/)
 10. [The Checks](https://web.archive.org/web/20200612224339/http://c2.com/ppr/checks.html)
 
 * [Patterns of System Integrationwith Enterprise Messaging](https://hillside.net/plop/plop2002/final/woolfbrown2.pdf)
