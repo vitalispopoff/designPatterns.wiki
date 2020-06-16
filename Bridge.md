@@ -20,7 +20,15 @@ I've cut some corners here by adding a HashMap which naturally connects the cont
 
 ## Implementation_02
 
-There are however some details that may need a work out: the `Client` is supposed to be interface dependent, so the Abstraction needs to be 
+There are however some details that may need a work out: the `Client` is supposed to be interface dependent, so the `Abstraction` class needs an abstract interface roof, it also ain't supposed to directly communicate with the `Client`. 
+
+This step looks somewhat like a dependency inversion principle in work, am I right?
+
+![Wiki. DIP initial state](https://en.wikipedia.org/wiki/Dependency_inversion_principle#/media/File:Traditional_Layers_Pattern.png)
+
+With dependency inversion principle the above becomes the below:
+
+![Wiki. DIP in action](https://en.wikipedia.org/wiki/Dependency_inversion_principle#/media/File:DIPLayersPattern.png)
 
 
 
