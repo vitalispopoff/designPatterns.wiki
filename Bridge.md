@@ -12,7 +12,7 @@ We get to the point straight away - for more subtle analysis just go to the fact
 
 ![Gotcha](https://github.com/vitalispopoff/designPatterns/blob/master/src/bridge/_implementation_01/uml/implementation_01.png)
 
-Back to the business: the client keeps the method, but now it's called via abstraction, which - depending on the provided context - will execute a proper implementation method. The procedure in its entirity is hidden from the client.
+Ad rem: the `Client` class keeps the method, but instead of processing anything, now it links the `Client` with the `Abstraction` class, which executes the method by refering to a proper implementation class with regards to the context.
 
-
+I've cut some corners here by adding a HashMap which naturally connects the context as the key with a particular implementation class object to be called out and ask politely to perform the method for the client.
 
