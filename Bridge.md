@@ -24,7 +24,7 @@ There are however some details that may need a work out: the `Client` is suppose
 
 This step looks somewhat like a dependency inversion principle in work, am I right?
 
-![Wiki. DIP initial state](https://en.wikipedia.org/wiki/Dependency_inversion_principle#/media/File:Traditional_Layers_Pattern.png)
+![Wiki. DIP initial state](https://upload.wikimedia.org/wikipedia/commons/4/42/Traditional_Layers_Pattern.png)
 
 With dependency inversion principle the above becomes the below:
 
