@@ -10,9 +10,18 @@ the cause for the pattern is somewhat similar to the factory family : want diffe
 
 We get to the point straight away - for more subtle analysis just go to the factories. Once there take a closer look at the connection between the factory class and the customer : this connection is in a matter of fact the bridge pattern.
 
+The connection mentioned above is painted blue.
+
 ![Gotcha](https://github.com/vitalispopoff/designPatterns/blob/master/src/bridge/_implementation_01/uml/implementation_01.png)
 
-Ad rem: the `Client` class keeps the method, but instead of processing anything, now it links the `Client` with the `Abstraction` class, which executes the method by refering to a proper implementation class with regards to the context.
+The `Client` class keeps the method, but instead of processing anything, now it links the `Client` with the `Abstraction` class, which executes the method by refering to a proper implementation class with regards to the context.
 
 I've cut some corners here by adding a HashMap which naturally connects the context as the key with a particular implementation class object to be called out and ask politely to perform the method for the client.
+
+## Implementation_02
+
+There are however some details that may need a work out: the `Client` is supposed to be interface dependent, so the Abstraction needs to be 
+
+
+
 
