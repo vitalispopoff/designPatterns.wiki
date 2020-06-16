@@ -28,7 +28,7 @@ This step looks somewhat like a dependency inversion principle in work, am I rig
 
 With dependency inversion principle the above becomes the below:
 
-![Wiki. DIP in action](https://en.wikipedia.org/wiki/Dependency_inversion_principle#/media/File:DIPLayersPattern.png)
+![Wiki. DIP in action](https://upload.wikimedia.org/wikipedia/commons/8/8d/DIPLayersPattern.png)
 
 
 
