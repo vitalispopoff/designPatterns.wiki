@@ -111,5 +111,10 @@ This section is thought to enlist all the sources found, considered worth furthe
 8.
 9. [Portland Pattern Repository](http://c2.com/ppr/)
 10. [The Checks](https://web.archive.org/web/20200612224339/http://c2.com/ppr/checks.html)
+11.
+12.
+13. [POSA vol.3](https://en.wikipedia.org/wiki/Pattern-Oriented_Software_Architecture#POSA3)
+14.
+15.
 
 * [Patterns of System Integrationwith Enterprise Messaging](https://hillside.net/plop/plop2002/final/woolfbrown2.pdf)
