@@ -30,6 +30,12 @@ With dependency inversion principle the above becomes the below:
 
 ![Wiki. DIP in action](https://upload.wikimedia.org/wikipedia/commons/8/8d/DIPLayersPattern.png)
 
+With this in mind lets rebuild the Abstraction into a DIP compliant structure.
+
+![Bridge : implementation_02,](https://github.com/vitalispopoff/designPatterns/blob/master/src/bridge/_implementation_02/uml/implementation_02.png)
+
+
+
 
 
 
