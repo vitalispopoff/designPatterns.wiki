@@ -2,7 +2,9 @@ Yup... It's design pattern learning time.
 
 The entry point is the _Design Patterns_ by the GoF. From there we'll try to catch as many _relevant_ patterns as possible in hope of catch'em all rather than discover anything new - after all we're here over 25 years late for that race.
 
-## List of the mentioned patterns
+## List of the patterns
+
+i'm aware of. the ones with `+` are probably a bare minimum to know.
 
 ```
 + abstract factory [1],[3]
