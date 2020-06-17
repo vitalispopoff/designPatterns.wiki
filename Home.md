@@ -102,7 +102,7 @@ The entry point is the _Design Patterns_ by the GoF. From there we'll try to cat
 This section is thought to enlist all the sources found, considered worth further inspection, and not moved to their respective subpages.
 
 1. Design Patterns, GoF
-2. [The Null Object Pattern](https://web.archive.org/web/20170810234401/http://www.cs.ox.ac.uk/people/jeremy.gibbons/dpa/nullobject.pdf)
+2. [The Null Object Pattern, JGibbons](https://web.archive.org/web/20170810234401/http://www.cs.ox.ac.uk/people/jeremy.gibbons/dpa/nullobject.pdf)
 3. [Software Design Pattern](https://en.wikipedia.org/wiki/Software_design_pattern)
 4. Agile Software Development, Principles, Patterns, and Practices
 5. [MFowler, Recurring Events](https://web.archive.org/web/20191105000411/http://c2.com/ppr/schedule.pdf)
@@ -116,5 +116,4 @@ This section is thought to enlist all the sources found, considered worth furthe
 13. [POSA vol.3](https://en.wikipedia.org/wiki/Pattern-Oriented_Software_Architecture#POSA3)
 14.
 15.
-
-* [Patterns of System Integrationwith Enterprise Messaging](https://hillside.net/plop/plop2002/final/woolfbrown2.pdf)
+16. [Patterns of System Integrationwith Enterprise Messaging](https://hillside.net/plop/plop2002/final/woolfbrown2.pdf)
