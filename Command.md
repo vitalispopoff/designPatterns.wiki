@@ -1,6 +1,11 @@
+The pattern separates a procedure call from its implementation, so the caller knows only how to call the procedure, and the `Command` class implementor knows only how to execute it in his own context.
 
+The GoF real life example looks a bit like this
 
-The pattern separates an operation (method ?) implementation from the client, encapsulates a call in an object, and enables keeping it in a dedicated data structure thus enabling introduction of the undo/redo-like functionalities, but also calling it in different contexts, just like the bridge did.
+![GoF Command pattern example structure](https://github.com/vitalispopoff/designPatterns/blob/master/src/command/_initialState/uml/initialState.png)
+
+The blue thingies are probably the pattern stuff, the green `Command` is certainly the thing.
+
 
 ## Initial case
 
