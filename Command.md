@@ -15,7 +15,7 @@ We cut the operation into three separate elements, each of them takes an exclusi
 
 
 
-
+### nope
 
 The block below is just thrash-pile of notes I was writing to wrap my head around the idea of the pattern.
 Don't bother.
