@@ -44,6 +44,8 @@ both described in [The Checks (:) Pattern Langauge of Information Integrity](htt
 
 ## State
 
+A good description calls for a good example, the example for the state pattern will be the dirt block family.
+
 
 ## Strategy
 
