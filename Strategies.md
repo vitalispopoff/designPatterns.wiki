@@ -44,7 +44,34 @@ both described in [The Checks (:) Pattern Langauge of Information Integrity](htt
 
 ## State
 
-A good description calls for a good example, the example for the state pattern will be the dirt block family.
+A good description calls for a good example, the example for the state pattern will be taken from the Minecraft.
+
+Yup.
+
+In the overworld one of the most common blocks of the top layer of ground is the dirt block. Actually it's a family of blocks, which switch with one another depending on the context (placing, and interaction).
+So we've got:
+
+* dirt,
+* coarse dirt,
+* mycelium,
+* grass,
+* grass path,
+* farmland...
+
+Different types of the block differ in their interaction with tools, animals, plants, and even the player. A good part of these interactions causes one type of the block to become another, like 
+
+* hoeing the grass turns it to the farmland, 
+* shoveling the grass turns it into the grass path,
+* jumping on the farmland causes it to become dirt
+* one may produce a coarse dirt with the formula including the dirt,
+* spilling the water over grass or mycelium turns it into the dirt,
+* in a daylight dirt may turn into mycelium or grass,
+* certain plants will grow or spread on different blocks,
+* some of the types prevent animals from spawning.
+
+So the name of the game is apparently to build a logic enabling these mechanics straight in the real-time game-play, while keeping all of the types close enough to respond to interaction as if it was a single type of block changing its state with a change of the context.
+
+
 
 
 ## Strategy
